@@ -70,7 +70,7 @@ void chaining() {
 }
 ```
 ## Building your own promise
-You can use [Deferred](../blob/master/org.nibiru.async.core/src/main/java/org/nibiru/async/core/impl/promise/Deferred.java) for this goal:
+You can use [Deferred](../blob/master/org.nibiru.async.core/src/main/java/org/nibiru/async/core/api/promise/Deferred.java) for this goal:
 ```
 Promise<Integer, RuntimeException> cusotmAsyncCall() {
     Deferred<Integer, RuntimeException> deferred = Deferred.defer();
@@ -92,5 +92,3 @@ Promise<Integer, RuntimeException> cusotmAsyncCall() {
     return deferred.promise();
 }
 ```
-
-
